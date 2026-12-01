@@ -1,0 +1,23 @@
+{
+  "fonts": [
+    {
+      "id": "lunar-icons",
+      "src": [
+        { "path": "./lunar-icons.woff", "format": "woff" }
+      ],
+      "weight": "normal",
+      "style": "normal"
+    }
+  ],
+  "iconDefinitions": {
+    "explorer-view-icon": { "fontCharacter": "\\E001" },
+    "search-view-icon": { "fontCharacter": "\\E002" },
+    "source-control-view-icon": { "fontCharacter": "\\E003" },
+    "run-view-icon": { "fontCharacter": "\\E004" },
+    "extensions-view-icon": { "fontCharacter": "\\E005" },
+    "remote-explorer-view-icon": { "fontCharacter": "\\E006" },
+    "test-view-icon": { "fontCharacter": "\\E007" },
+    "accounts-view-bar-icon": { "fontCharacter": "\\E008" },
+    "settings-view-bar-icon": { "fontCharacter": "\\E009" }
+  }
+}

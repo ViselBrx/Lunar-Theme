@@ -1,0 +1,57 @@
+{
+  "name": "lunar-theme",
+  "displayName": "Lunar Theme",
+  "description": "Three special lunar-themed themes for VS Code.",
+  "version": "0.2.0",
+  "publisher": "viselbrx",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ViselBrx/Lunar-Theme.git"
+  },
+  "engines": { "vscode": "^1.80.0" },
+  "categories": ["Themes"],
+  "keywords": [
+    "dark theme",
+    "color theme",
+    "vscode theme",
+    "lunar",
+    "moon",
+    "space",
+    "cosmic",
+    "night",
+    "ultra dark",
+    "orchid",
+    "regolith",
+    "tide",
+    "purple",
+    "olive",
+    "teal",
+    "syntax highlighting",
+    "tema escuro",
+    "tema lunar",
+    "tema espacial",
+    "icons",
+    "product icons",
+    "activity bar",
+    "moon icons"
+  ],
+  "icon": "Assets/lunar.png",
+  "sponsor": {
+    "url": "https://github.com/sponsors/ViselBrx"
+  },
+  "contributes": {
+    "themes": [
+      { "label": "Orchid", "uiTheme": "vs-dark", "path": "./themes/lunar-orchid-color-theme.json" },
+      { "label": "Regolith", "uiTheme": "vs-dark", "path": "./themes/lunar-regolith-color-theme.json" },
+      { "label": "Tide", "uiTheme": "vs-dark", "path": "./themes/lunar-tide-color-theme.json" }
+    ],
+    "productIconThemes": [
+      {
+        "id": "lunar-icons",
+        "label": "Lunar Icons",
+        "path": "./icons/lunar-product-icons.json"
+      }
+    ]
+  }
+}
