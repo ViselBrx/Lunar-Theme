@@ -1,4 +1,4 @@
-# Lunar Theme 💜
+# Lunar Moon Theme 💜
 
 A dark collection for VS Code, with three themes and lunar product icons.
 
